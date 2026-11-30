@@ -6,7 +6,7 @@ Phase Router MCP is a **remote** server over Streamable HTTP. There is nothing t
 
 ## What you need
 
-- A Phase Router API key (`phk_...`). The user creates it at https://router.phase.xyz/dashboard. Ask the user for the key; never invent one.
+- A Phase Router API key (`phk_...`). The user creates it at https://router.phase.xyz/dashboard?utm_source=cline-marketplace&utm_medium=catalog. Ask the user for the key; never invent one.
 
 ## Steps
 
@@ -40,4 +40,4 @@ cline mcp install phase-router --transport http https://mcp.ai.phase.xyz/mcp --h
 - `402` on a tool call: the key has no balance. The user tops it up in the dashboard.
 - The client only supports stdio servers: use any stdio-to-HTTP MCP bridge and point it at `https://mcp.ai.phase.xyz/mcp` with the same header.
 
-More: [configs for other clients](configs/) · docs https://router.phase.xyz/docs
+More: [configs for other clients](configs/) · docs https://router.phase.xyz/docs?utm_source=cline-marketplace&utm_medium=catalog
