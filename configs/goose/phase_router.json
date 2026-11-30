@@ -50,9 +50,9 @@
   "dynamic_models": true,
   "supports_streaming": true,
   "requires_auth": true,
-  "model_doc_link": "https://router.phase.xyz/models",
+  "model_doc_link": "https://router.phase.xyz/models?utm_source=goose&utm_medium=catalog",
   "setup_steps": [
-    "Sign in at https://router.phase.xyz/dashboard and create an API key (phk_...)",
+    "Sign in at https://router.phase.xyz/dashboard?utm_source=goose&utm_medium=catalog and create an API key (phk_...)",
     "Paste the key above as PHASE_API_KEY"
   ]
 }
