@@ -7,15 +7,15 @@ Use these texts and files when listing Phase Router in a catalog. Machine-readab
 | Name | Phase Router |
 | One line | One OpenAI-compatible API for every model: price of each call in the answer, signed receipt for each call. |
 | Short description | OpenAI-compatible model router: about 400 models behind one API key, pay per call by key or per request in USDT (x402), a signed receipt for every call. |
-| Website | https://router.phase.xyz |
-| Docs | https://router.phase.xyz/docs |
+| Website | https://router.phase.xyz/?utm_source=brand-card&utm_medium=directory&utm_campaign=distribution |
+| Docs | https://router.phase.xyz/docs?utm_source=brand-card&utm_medium=directory&utm_campaign=distribution |
 | API base URL | `https://router.phase.xyz/v1` (OpenAI-compatible; Anthropic Messages at `/v1/messages`) |
-| Models and prices | https://router.phase.xyz/models |
+| Models and prices | https://router.phase.xyz/models?utm_source=brand-card&utm_medium=directory&utm_campaign=distribution |
 | MCP server | `https://mcp.ai.phase.xyz/mcp` (Streamable HTTP, API key; registry `xyz.phase.ai/gateway`) |
 | x402 | https://router.phase.xyz/.well-known/x402 (USDT on Phase L1, `eip155:1015`) |
 | Categories | AI gateway, LLM router, Model aggregator, Developer tools, Payments / x402 |
 | Tags | llm, openai-compatible, anthropic-compatible, model-router, ai-gateway, mcp, x402, usdt, pay-per-call, receipts, open-models, embeddings, image-generation |
-| Pricing | Pay per call: model token price plus a small fixed per-call fee; no subscription. Prices: https://router.phase.xyz/models |
+| Pricing | Pay per call: model token price plus a small fixed per-call fee; no subscription. Prices: https://router.phase.xyz/models?utm_source=brand-card&utm_medium=directory&utm_campaign=distribution |
 | Company | Phase Labs Technologies Inc |
 | Contact | ai@phase.xyz |
 

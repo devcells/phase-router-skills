@@ -7,7 +7,7 @@ Two independent ways to use Phase Router from [Claude Code](https://code.claude.
 2. **Phase Router as Claude Code's model endpoint**: Phase Router speaks the Anthropic Messages API
    (`/v1/messages`, `/v1/messages/count_tokens`), so Claude Code can run on it like on any LLM gateway.
 
-You need a Phase API key `phk_...` from https://router.phase.xyz/dashboard?utm_source=claude-code-guide&utm_medium=guide.
+You need a Phase API key `phk_...` from https://router.phase.xyz/dashboard?utm_source=claude-code-guide&utm_medium=guide&utm_campaign=distribution.
 
 ## 1. MCP server
 
@@ -62,7 +62,7 @@ shows `Anthropic base URL: https://router.phase.xyz` and the credential source.
 ### Models
 
 - Claude models are in the Phase Router catalog (`claude-sonnet-5-5`, `claude-opus-5-5`, `claude-haiku-4-5`, ...;
-  see https://router.phase.xyz/models?utm_source=claude-code-guide&utm_medium=guide). Pick them with `ANTHROPIC_MODEL`, and set `ANTHROPIC_DEFAULT_HAIKU_MODEL` for
+  see https://router.phase.xyz/models?utm_source=claude-code-guide&utm_medium=guide&utm_campaign=distribution). Pick them with `ANTHROPIC_MODEL`, and set `ANTHROPIC_DEFAULT_HAIKU_MODEL` for
   background tasks.
 - On your own Anthropic key (BYOK): add `ANTHROPIC_CUSTOM_HEADERS="X-Phase-BYOK-Anthropic: sk-ant-..."`. Phase Router
   then passes the request to Anthropic unchanged (prompt caching, thinking and server tools work as on a direct call)
@@ -78,6 +78,6 @@ export ANTHROPIC_DEFAULT_HAIKU_MODEL=gpt-oss-120b
 
 ### Cost and limits
 
-Every call is billed from the key's balance at the model's price (https://router.phase.xyz/models?utm_source=claude-code-guide&utm_medium=guide) and has a receipt
+Every call is billed from the key's balance at the model's price (https://router.phase.xyz/models?utm_source=claude-code-guide&utm_medium=guide&utm_campaign=distribution) and has a receipt
 (`X-Phase-Task-Id` header; https://router.phase.xyz/receipts/<task_id>). The key's balance and daily cap bound
 the spending (`GET https://router.phase.xyz/v1/key` shows both).
