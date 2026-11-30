@@ -1,7 +1,7 @@
 # curl
 
 ```bash
-export PHASE_API_KEY=phk_...   # https://router.phase.xyz/dashboard?utm_source=github-skills&utm_medium=catalog
+export PHASE_API_KEY=phk_...   # https://router.phase.xyz/dashboard?utm_source=github-skills&utm_medium=catalog&utm_campaign=distribution
 ```
 
 Models and prices (public, no key). Prices are micro-USD per 1M tokens: `38500` = $0.0385 per 1M.

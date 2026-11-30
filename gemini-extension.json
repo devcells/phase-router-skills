@@ -12,7 +12,7 @@
   "settings": [
     {
       "name": "Phase API key",
-      "description": "Your Phase Router API key (phk_...), from https://router.phase.xyz/dashboard?utm_source=gemini-cli&utm_medium=catalog",
+      "description": "Your Phase Router API key (phk_...), from https://router.phase.xyz/dashboard?utm_source=gemini-cli&utm_medium=catalog&utm_campaign=distribution",
       "envVar": "PHASE_API_KEY",
       "sensitive": true
     }

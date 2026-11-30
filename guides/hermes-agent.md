@@ -4,7 +4,7 @@
 endpoint. Phase Router plugs in as its model provider (one key for about 400 models, the router can pick the model per
 request) and, optionally, as an MCP server.
 
-You need a Phase API key `phk_...` from https://router.phase.xyz/dashboard.
+You need a Phase API key `phk_...` from https://router.phase.xyz/dashboard?utm_source=hermes-guide&utm_medium=guide&utm_campaign=distribution.
 
 ## 1. Model provider
 
@@ -21,7 +21,7 @@ PHASE_API_KEY=phk_...
 |---|---|
 | API base URL | `https://router.phase.xyz/v1` |
 | API key | your `phk_...` key |
-| Model name | `auto` (the router picks), or an id from https://router.phase.xyz/models such as `qwen3-coder-480b`, `kimi-k2.6`, `glm-5.3`, `deepseek-v3.2` |
+| Model name | `auto` (the router picks), or an id from https://router.phase.xyz/models?utm_source=hermes-guide&utm_medium=guide&utm_campaign=distribution such as `qwen3-coder-480b`, `kimi-k2.6`, `glm-5.3`, `deepseek-v3.2` |
 
 **Or in `~/.hermes/config.yaml`:**
 

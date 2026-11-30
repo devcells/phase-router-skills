@@ -4,7 +4,7 @@ How a team moves its Phase Router usage onto its own balance: sign in, top up wi
 
 ## English
 
-1. Open https://router.phase.xyz/dashboard?utm_source=wallet-guide&utm_medium=guide and sign in with your work email (we email you a one-time code).
+1. Open https://router.phase.xyz/dashboard?utm_source=wallet-guide&utm_medium=guide&utm_campaign=distribution and sign in with your work email (we email you a one-time code).
 2. Make sure your wallet (MetaMask or any WalletConnect wallet) holds USDT on Phase L1. If your USDT is on Ethereum, BNB Chain, Arbitrum, Base or Polygon, bridge it first: https://phase.xyz/docs/md/bridge.md (send from a personal wallet, not from an exchange; it arrives at the same address in 1–15 minutes, minimum 1 USDT).
 3. In the dashboard, click **Top up with USDT** and pick $5, $20, $50 or $100.
 4. Connect the wallet and approve the network switch to Phase if asked.
@@ -18,7 +18,7 @@ For a monitoring bot or health pings: put the new key in the bot's config, keep 
 
 ## Русский
 
-1. Откройте https://router.phase.xyz/dashboard?utm_source=wallet-guide&utm_medium=guide и войдите рабочей почтой (придёт одноразовый код).
+1. Откройте https://router.phase.xyz/dashboard?utm_source=wallet-guide&utm_medium=guide&utm_campaign=distribution и войдите рабочей почтой (придёт одноразовый код).
 2. Нужен USDT в сети Phase L1 на вашем кошельке (MetaMask или любой WalletConnect). Если USDT в Ethereum, BNB Chain, Arbitrum, Base или Polygon — сначала переведите через мост: https://phase.xyz/docs/md/bridge.md (с личного кошелька, не с биржи; приходит на тот же адрес за 1–15 минут, минимум 1 USDT).
 3. В кабинете нажмите **Top up with USDT** и выберите $5, $20, $50 или $100.
 4. Подключите кошелёк и разрешите переключение на сеть Phase, если спросит.
@@ -33,5 +33,5 @@ For a monitoring bot or health pings: put the new key in the bot's config, keep 
 ## Notes
 
 - Bridge details and limits: https://phase.xyz/docs/md/bridge.md (one-way for now; the USDT arrives at the address you sent from).
-- Pay per request without an account (x402): https://router.phase.xyz/docs?utm_source=wallet-guide&utm_medium=guide
+- Pay per request without an account (x402): https://router.phase.xyz/docs?utm_source=wallet-guide&utm_medium=guide&utm_campaign=distribution
 - Questions: ai@phase.xyz

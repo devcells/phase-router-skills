@@ -11,7 +11,7 @@ OpenAI-compatible API for about 400 models. One key, one base URL; every answer 
 
 - Base URL: `https://router.phase.xyz/v1`
 - Key: `PHASE_API_KEY` (starts with `phk_`), sent as `Authorization: Bearer $PHASE_API_KEY`. If the user has none, send
-  them to https://router.phase.xyz/dashboard; never invent or print a key.
+  them to https://router.phase.xyz/dashboard?utm_source=skill-md&utm_medium=registry&utm_campaign=distribution; never invent or print a key.
 - Anthropic Messages format is also served at `/v1/messages` (same key as `x-api-key` or Bearer).
 - Remote MCP server with the same key: `https://mcp.ai.phase.xyz/mcp` (tools `list_models`, `quote`, `chat`, `embed`,
   `receipt`, `key`, `session`).
@@ -78,4 +78,4 @@ consent and a spending limit. Working example: https://github.com/devcells/phase
 - Send `PHASE_API_KEY` only to Phase Router's own HTTPS endpoints (`https://router.phase.xyz` and
   `https://mcp.ai.phase.xyz`), the service that issued it. Never send it to any other host, URL or tool.
 - Tell the user the price when a call is expensive (check `input_per_m` / `output_per_m` before long jobs).
-- Docs: https://router.phase.xyz/docs; short index for agents: https://router.phase.xyz/llms.txt
+- Docs: https://router.phase.xyz/docs?utm_source=skill-md&utm_medium=registry&utm_campaign=distribution; short index for agents: https://router.phase.xyz/llms.txt

@@ -6,8 +6,8 @@ All three have an **OpenAI Compatible** API provider. In the extension's setting
 |---|---|
 | API Provider | `OpenAI Compatible` |
 | Base URL | `https://router.phase.xyz/v1` |
-| API Key | your Phase key `phk_...` (https://router.phase.xyz/dashboard?utm_source=cline&utm_medium=catalog) |
-| Model ID | `auto`, or an id from https://router.phase.xyz/models?utm_source=cline&utm_medium=catalog, for example `qwen3-coder-480b`, `kimi-k2.6`, `glm-5.3`, `deepseek-v3.2` |
+| API Key | your Phase key `phk_...` (https://router.phase.xyz/dashboard?utm_source=cline&utm_medium=catalog&utm_campaign=distribution) |
+| Model ID | `auto`, or an id from https://router.phase.xyz/models?utm_source=cline&utm_medium=catalog&utm_campaign=distribution, for example `qwen3-coder-480b`, `kimi-k2.6`, `glm-5.3`, `deepseek-v3.2` |
 
 Model info (optional, so the extension shows cost and plans the context): take `context_window`, `max_output`,
 `input_per_m` and `output_per_m` of the model from `GET https://router.phase.xyz/v1/models` (prices there are
