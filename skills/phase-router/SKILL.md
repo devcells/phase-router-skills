@@ -1,11 +1,11 @@
 ---
 name: phase-router
-description: Call LLMs and media models through Phase Router (router.phase.xyz), an OpenAI-compatible router with about 400 models, the price of each call in the answer and a signed receipt. Use when the user wants to call a model through Phase Router, pick the cheapest suitable model, compare model prices, embed text, generate images or speech, check a Phase API key's balance, or pay per request in USDT (x402) without an account.
+description: Call LLMs and media models through Phase Router (router.phase.xyz), an OpenAI-compatible router with 350+ models, the price of each call in the answer and a signed receipt. Use when the user wants to call a model through Phase Router, pick the cheapest suitable model, compare model prices, embed text, generate images or speech, check a Phase API key's balance, or pay per request in USDT (x402) without an account.
 ---
 
 # Phase Router
 
-OpenAI-compatible API for about 400 models. One key, one base URL; every answer says which model ran and what it cost.
+OpenAI-compatible API for 350+ models. One key, one base URL; every answer says which model ran and what it cost.
 
 ## Connect
 

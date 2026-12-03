@@ -2,7 +2,7 @@
   "name": "phase_router",
   "engine": "openai",
   "display_name": "Phase Router",
-  "description": "OpenAI-compatible router for ~370 models with per-call cost and a signed receipt on every call; `auto` picks the cheapest model that can do the task",
+  "description": "OpenAI-compatible router for 350+ models with per-call cost and a signed receipt on every call; `auto` picks the cheapest model that can do the task",
   "api_key_env": "PHASE_API_KEY",
   "base_url": "https://router.phase.xyz/v1",
   "catalog_provider_id": "phase",
