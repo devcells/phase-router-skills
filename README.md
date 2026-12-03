@@ -1,6 +1,6 @@
 # Phase Router for agents
 
-[Phase Router](https://router.phase.xyz/?utm_source=github-skills&utm_medium=catalog&utm_campaign=distribution) is an OpenAI-compatible model router: one API for about 400 models
+[Phase Router](https://router.phase.xyz/?utm_source=github-skills&utm_medium=catalog&utm_campaign=distribution) is an OpenAI-compatible model router: one API for 350+ models
 (open models such as DeepSeek, Qwen, Llama, gpt-oss, Kimi, GLM, MiniMax, plus image, video, speech, embedding and
 rerank models), the price of every call in the answer, and a signed receipt for each call.
 

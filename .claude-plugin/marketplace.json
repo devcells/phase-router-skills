@@ -6,7 +6,7 @@
     {
       "name": "phase-router",
       "source": "./",
-      "description": "Skill and remote MCP server for Phase Router: ~370 models through one OpenAI-compatible API, the price of each call in the answer, a signed receipt, x402 pay-per-request.",
+      "description": "Skill and remote MCP server for Phase Router: 350+ models through one OpenAI-compatible API, the price of each call in the answer, a signed receipt, x402 pay-per-request.",
       "version": "0.1.0",
       "category": "development",
       "homepage": "https://router.phase.xyz/?utm_source=claude-plugin&utm_medium=marketplace&utm_campaign=distribution"

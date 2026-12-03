@@ -1,7 +1,7 @@
 # Hermes Agent and Phase Router
 
 [Hermes Agent](https://github.com/NousResearch/hermes-agent) by Nous Research works with any OpenAI-compatible
-endpoint. Phase Router plugs in as its model provider (one key for about 400 models, the router can pick the model per
+endpoint. Phase Router plugs in as its model provider (one key for 350+ models, the router can pick the model per
 request) and, optionally, as an MCP server.
 
 You need a Phase API key `phk_...` from https://router.phase.xyz/dashboard?utm_source=hermes-guide&utm_medium=guide&utm_campaign=distribution.
