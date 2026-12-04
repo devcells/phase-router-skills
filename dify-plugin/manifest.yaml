@@ -1,0 +1,43 @@
+version: 0.1.0
+type: plugin
+author: phase
+name: phase_router
+label:
+  en_US: Phase Router
+description:
+  en_US: 350+ models through one OpenAI-compatible API, with an auto model that picks the cheapest model able to do the task, the cost of every call and a signed receipt.
+icon: icon.svg
+tags:
+  - other
+resource:
+  memory: 268435456
+  permission:
+    model:
+      enabled: true
+      llm: true
+      text_embedding: false
+      rerank: false
+      tts: false
+      speech2text: false
+      moderation: false
+plugins:
+  models:
+    - provider/phase_router.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 1.0.0
+created_at: 2026-11-25T00:00:00+00:00
+privacy: PRIVACY.md
+repo: https://github.com/devcells/phase-router-skills/tree/main/dify-plugin
+contact: ai@phase.xyz
+network:
+  domains:
+    - router.phase.xyz
+verified: false

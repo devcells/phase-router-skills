@@ -71,6 +71,7 @@ r = client.chat.completions.create(model="auto", messages=[{"role": "user", "con
 | [`guides/hermes-agent.md`](guides/hermes-agent.md) | Hermes Agent (Nous Research): provider and MCP server |
 | [`configs/`](configs) | Claude Code, Cursor, Cline / Kilo Code / Roo Code, LiteLLM, Hermes Agent |
 | [`gemini-extension.json`](gemini-extension.json) | Gemini CLI extension (the MCP server) |
+| [`dify-plugin/`](dify-plugin) | Dify model provider plugin (source of `phase/phase_router` for the Dify Marketplace) |
 | [`brand/`](brand) | Listing card: names, descriptions, logo, tags, contact |
 
 ## Install the skill
@@ -87,6 +88,11 @@ gemini extensions install https://github.com/devcells/phase-router-skills
 ```
 
 The extension asks for `PHASE_API_KEY` and adds the Phase Router MCP server.
+
+## Dify plugin
+
+[`dify-plugin/`](dify-plugin) is the source of the Phase Router model provider plugin for Dify (`phase/phase_router`).
+Package it with the Dify plugin CLI: `dify-plugin plugin package ./dify-plugin`. Setup and models: [`dify-plugin/README.md`](dify-plugin/README.md).
 
 ## License
 
