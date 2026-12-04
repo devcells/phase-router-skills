@@ -21,10 +21,10 @@ ready-made configs for popular clients. It contains no product code.
 ## How to pay
 
 - **API key (prepaid balance).** Sign up at https://router.phase.xyz/dashboard?utm_source=github-skills&utm_medium=catalog&utm_campaign=distribution, create a key `phk_...`.
-  You pay the token price of the model that ran plus a small fixed fee per call; the key has a balance and a daily cap.
+  You pay only the token price of the model that ran (no per-call fee with a key); the key has a balance and a daily cap.
 - **Per request in USDT, no account (x402).** Send the request without a key: the answer is `402 Payment Required`
   with the price ceiling of that request in USDT on Phase L1 (network `eip155:1015`). Sign the authorization with your
-  wallet and repeat the request; you are charged what the answer actually cost, never more than the ceiling. See
+  wallet and repeat the request; you are charged what the answer actually cost plus a small fixed per-call settlement fee, never more than the ceiling. See
   [`examples/x402`](examples/x402).
 - **Your own provider key (BYOK)** for closed models: https://router.phase.xyz/models?access=byok
 
