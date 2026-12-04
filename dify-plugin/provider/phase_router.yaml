@@ -1,0 +1,86 @@
+provider: phase_router
+label:
+  en_US: Phase Router
+description:
+  en_US: 350+ models through one OpenAI-compatible API; `auto` picks the cheapest model that can do the task.
+icon_small:
+  en_US: icon.svg
+icon_large:
+  en_US: icon.svg
+help:
+  title:
+    en_US: Get your API key from Phase Router
+  url:
+    en_US: https://router.phase.xyz/dashboard
+supported_model_types:
+  - llm
+configurate_methods:
+  - predefined-model
+  - customizable-model
+provider_credential_schema:
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your Phase Router API key (phk_...)
+model_credential_schema:
+  model:
+    label:
+      en_US: Model ID
+    placeholder:
+      en_US: A model id from https://router.phase.xyz/v1/models
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your Phase Router API key (phk_...)
+    - variable: context_size
+      label:
+        en_US: Context size
+      type: text-input
+      required: true
+      default: "131072"
+      placeholder:
+        en_US: The model's phase.context_window from GET /v1/models
+    - variable: max_tokens_to_sample
+      label:
+        en_US: Upper bound for max tokens
+      type: text-input
+      default: "8192"
+    - variable: function_calling_type
+      label:
+        en_US: Tool calling
+      type: select
+      required: false
+      default: tool_call
+      options:
+        - value: tool_call
+          label:
+            en_US: Supported
+        - value: no_call
+          label:
+            en_US: Not supported
+    - variable: vision_support
+      label:
+        en_US: Vision (image input)
+      type: select
+      required: false
+      default: not_support
+      options:
+        - value: support
+          label:
+            en_US: Supported
+        - value: not_support
+          label:
+            en_US: Not supported
+extra:
+  python:
+    provider_source: provider/phase_router.py
+    model_sources:
+      - models/llm/llm.py
