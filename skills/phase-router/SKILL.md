@@ -20,7 +20,7 @@ OpenAI-compatible API for 350+ models. One key, one base URL; every answer says 
 
 1. `GET https://router.phase.xyz/v1/models` (no key needed). Each item has `id` and a `phase` object:
    `input_per_m` / `output_per_m` (micro-USD per 1M tokens: divide by 1,000,000 for USD), `per_call` (micro-USD fixed
-   fee per call), `kind` (`chat`, `embeddings`, `image`, `image_edit`, `video`, `tts`, `asr`, `rerank`, `music`),
+   fee per call, charged only when paying per request from a wallet via x402; a prepaid key pays no per-call fee), `kind` (`chat`, `embeddings`, `image`, `image_edit`, `video`, `tts`, `asr`, `rerank`, `music`),
    `context_window`, `max_output`, `capabilities` (`tools`, `json_mode`, `vision`, `streaming`, ...).
 2. Not sure which model: use `auto` (the router picks the cheapest model that can do the task well), `eco` (cheapest),
    `premium` (strongest) or `agentic` (tool use, long multi-step work).

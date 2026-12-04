@@ -15,7 +15,7 @@ Use these texts and files when listing Phase Router in a catalog. Machine-readab
 | x402 | https://router.phase.xyz/.well-known/x402 (USDT on Phase L1, `eip155:1015`) |
 | Categories | AI gateway, LLM router, Model aggregator, Developer tools, Payments / x402 |
 | Tags | llm, openai-compatible, anthropic-compatible, model-router, ai-gateway, mcp, x402, usdt, pay-per-call, receipts, open-models, embeddings, image-generation |
-| Pricing | Pay per call: model token price plus a small fixed per-call fee; no subscription. Prices: https://router.phase.xyz/models?utm_source=brand-card&utm_medium=directory&utm_campaign=distribution |
+| Pricing | Pay per call: with an API key, the model's token price only; per request from a wallet (x402), the token price plus a small fixed settlement fee; no subscription. Prices: https://router.phase.xyz/models?utm_source=brand-card&utm_medium=directory&utm_campaign=distribution |
 | Company | Phase Labs Technologies Inc |
 | Contact | ai@phase.xyz |
 
