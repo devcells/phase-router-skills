@@ -14,6 +14,8 @@ How a team moves its Phase Router usage onto its own balance: sign in, top up wi
 8. Send one test request and check that the answer comes back and the balance goes down.
 9. Top up again before the balance runs out; the dashboard shows balance and spend per day.
 
+An agent that holds only the key can top up the same balance by itself, without the dashboard: `POST /v1/key/topup` with the key, then sign the USDT quote it returns (https://router.phase.xyz/docs#topup-api).
+
 For a monitoring bot or health pings: put the new key in the bot's config, keep pings on a cheap model, and check the balance in the dashboard once a week (a $5 top-up covers months of pings).
 
 ## Русский
@@ -27,6 +29,8 @@ For a monitoring bot or health pings: put the new key in the bot's config, keep 
 7. Замените старый ключ в интеграции: `Authorization: Bearer <новый ключ>`, адрес `https://router.phase.xyz/v1`.
 8. Отправьте один тестовый запрос: ответ пришёл, баланс уменьшился.
 9. Пополняйте заранее; в кабинете видны баланс и расход по дням.
+
+Агент, у которого есть только ключ, может пополнить тот же баланс сам, без кабинета: `POST /v1/key/topup` с ключом, затем подписать котировку USDT из ответа (https://router.phase.xyz/docs#topup-api).
 
 Для бота мониторинга (пинги): новый ключ — в конфиг бота, пинги на дешёвой модели, баланс проверять раз в неделю ($5 хватает на месяцы пингов).
 

@@ -59,10 +59,19 @@ Other endpoints with the same key: `/v1/embeddings`, `/v1/images/generations`, `
 | Status | Meaning | Do |
 |---|---|---|
 | 401 `invalid_api_key` | key wrong or disabled | ask the user for a valid key |
-| 402 `insufficient_balance` | key out of balance | tell the user to add balance in the dashboard |
+| 402 `insufficient_balance` | key out of balance | `error.top_up` says how to top up (see below); top up only with the user's consent and limit, otherwise tell the user to add balance in the dashboard |
 | 402 with `accepts` and no key | x402 quote: the request can be paid per call in USDT | pay only if the user set up a wallet and agreed to the price (see below) |
 | 429 `daily_cap_reached` | key's daily cap reached (resets 00:00 UTC) | wait or raise the cap |
 | 503 `overloaded` | retry later | back off and retry |
+
+## Top up the balance with the key
+
+A key of a self-serve account can top up its account without the dashboard (when `error.top_up.available` is
+`true`). `POST https://router.phase.xyz/v1/key/topup` with the key and `{"amount_usd": N}` (N = 5, 20, 50 or 100)
+answers an x402 `402` quote for exactly N USDT on Phase L1; sign it like a per-request payment (below) and repeat the
+same POST with `PAYMENT-SIGNATURE`. `200` = credited, `202` = settling: poll `GET /v1/key/topups/{ref}` until
+`status` is `settled`. The same payment sent again never credits twice. A key issued by an operator answers `403
+topup_needs_account`: ask its owner. Never top up without the user's consent to the amount.
 
 ## Pay per request without an account (x402)
 
