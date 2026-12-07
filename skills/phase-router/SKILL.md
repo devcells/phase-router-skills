@@ -28,20 +28,18 @@ OpenAI-compatible API for 350+ models. One key, one base URL; every answer says 
 
 ## Call
 
-```bash
-curl -s https://router.phase.xyz/v1/chat/completions \
-  -H "Authorization: Bearer $PHASE_API_KEY" -H "content-type: application/json" \
-  -d '{"model": "auto", "messages": [{"role": "user", "content": "Summarize this in one line: ..."}]}'
-```
+Use any OpenAI SDK with the base URL fixed to `https://router.phase.xyz/v1`:
 
 ```python
 import os
 from openai import OpenAI
 
 client = OpenAI(base_url="https://router.phase.xyz/v1", api_key=os.environ["PHASE_API_KEY"])
-r = client.chat.completions.create(model="auto", messages=[{"role": "user", "content": "Hello"}])
+r = client.chat.completions.create(model="auto", messages=[{"role": "user", "content": "Summarize this in one line: ..."}])
 print(r.choices[0].message.content)
 ```
+
+Shell examples (models, chat, streaming, embeddings): `examples/curl` in this repository.
 
 Other endpoints with the same key: `/v1/embeddings`, `/v1/images/generations`, `/v1/images/edits`, `/v1/audio/speech`,
 `/v1/audio/transcriptions`, `/v1/rerank`, `/v1/videos`.

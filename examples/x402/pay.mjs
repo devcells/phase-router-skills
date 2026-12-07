@@ -6,6 +6,7 @@
 import { privateKeyToAccount } from "viem/accounts";
 
 const BASE = process.env.PHASE_BASE_URL ?? "https://router.phase.xyz";
+if (!BASE.startsWith("https://")) throw new Error("PHASE_BASE_URL must be an https:// URL");
 const MAX_USD = Number(process.env.MAX_USD ?? "0.01"); // refuse quotes above this (USD; USDT has 6 decimals)
 const account = privateKeyToAccount(process.env.PHASE_WALLET_KEY);
 
