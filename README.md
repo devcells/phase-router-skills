@@ -71,6 +71,7 @@ r = client.chat.completions.create(model="auto", messages=[{"role": "user", "con
 | [`guides/hermes-agent.md`](guides/hermes-agent.md) | Hermes Agent (Nous Research): provider and MCP server |
 | [`configs/`](configs) | Claude Code, Cursor, Cline / Kilo Code / Roo Code, LiteLLM, Hermes Agent |
 | [`gemini-extension.json`](gemini-extension.json) | Gemini CLI extension (the MCP server) |
+| [`hermes-plugin/`](hermes-plugin) | Hermes Agent model provider plugin (`phase`), for the Hermes plugin catalog |
 | [`dify-plugin/`](dify-plugin) | Dify model provider plugin (source of `phase/phase_router` for the Dify Marketplace) |
 | [`brand/`](brand) | Listing card: names, descriptions, logo, tags, contact |
 
