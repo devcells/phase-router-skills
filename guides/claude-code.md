@@ -51,7 +51,7 @@ To keep it for every session (including background agents), put the same values 
 Verify before starting Claude Code:
 
 ```bash
-curl -sS -X POST "$ANTHROPIC_BASE_URL/v1/messages" \
+curl -sS -X POST https://router.phase.xyz/v1/messages \
   -H "Authorization: Bearer $ANTHROPIC_AUTH_TOKEN" -H "anthropic-version: 2023-06-01" -H "content-type: application/json" \
   -d '{"model": "claude-haiku-4-5", "max_tokens": 1, "messages": [{"role": "user", "content": "."}]}'
 ```
