@@ -1,0 +1,13 @@
+name: phase-router
+kind: model-provider
+version: 0.1.0
+description: "Phase Router: OpenAI-compatible router for 350+ models, with the price of each call in the answer and a signed receipt."
+author: Phase
+license: MIT
+homepage: https://github.com/devcells/phase-router-skills
+requires_hermes: ">=0.23.6"
+requires_env:
+  - name: PHASE_API_KEY
+    description: Phase Router API key (phk_...)
+    url: https://router.phase.xyz/dashboard?utm_source=hermes-plugin&utm_medium=catalog&utm_campaign=distribution
+    secret: true
